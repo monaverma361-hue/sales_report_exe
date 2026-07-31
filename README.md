@@ -42,8 +42,7 @@ Technologies Used
 pip install -r requirements.txt
 
 
-
-Run the Application
+* Run the Application
 
 python main.py
 
