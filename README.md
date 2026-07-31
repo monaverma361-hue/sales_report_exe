@@ -41,20 +41,20 @@ Technologies Used
 
 pip install -r requirements.txt
 
-⸻
+
 
 Run the Application
 
 python main.py
 
-⸻
+
 
 Supported File Formats
 
 * CSV (.csv)
 * Excel (.xlsx)
 
-⸻
+
 
 Reports Generated
 
@@ -85,14 +85,9 @@ The application can clean uploaded datasets by:
 
 
 
-
-
 Author
 
 Mona Verma
 
-⸻
 
-License
 
-This project is intended for educational and portfolio purposes.
