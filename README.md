@@ -82,6 +82,13 @@ The application can clean uploaded datasets by:
 * Preserving cleaned data for download
 
 
+## Note
+
+This application was developed for a specific sales data format based on a business reporting requirement. It is designed to process datasets that follow the same structure.
+
+The project demonstrates how a customized desktop application can automate reporting and analysis for a particular business workflow. If the input data format changes, the application can be adapted accordingly.
+
+
 
 
 Author
